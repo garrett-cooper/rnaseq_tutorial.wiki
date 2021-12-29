@@ -2,6 +2,7 @@ Welcome to the differential expression wiki!
 
 
 Load in file with both GENEID and TRANSCRIPTID
+
 `tx2gene = read.csv("/Users/garrettcooper/Documents/Emory/Rotations/hong-rotation/Data/tx2gene_table-1.csv")`
 
 
